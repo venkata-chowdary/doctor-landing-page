@@ -1,6 +1,7 @@
 import { CalendarCheck, Phone } from "lucide-react";
 import Image from "next/image";
 
+import BookArrow from "@/components/book-arrow";
 import { buttonClasses } from "@/components/button-styles";
 import { clinic } from "@/data/clinic";
 import { hero } from "@/data/hero";
@@ -25,6 +26,7 @@ export default function Hero() {
               <a href={clinic.bookingHref} target="_blank" rel="noopener noreferrer" className={buttonClasses("primary", "lg")}>
                 <CalendarCheck aria-hidden="true" className="size-5" />
                 {clinic.labels.book}
+                <BookArrow />
                 <span className="sr-only">({clinic.labels.opensInNewTab})</span>
               </a>
               <a href={clinic.phone.callHref} className={buttonClasses("outline", "lg")}>
