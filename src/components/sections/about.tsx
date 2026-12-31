@@ -33,7 +33,7 @@ export default function About() {
 
       <div className="mt-12 grid gap-5 md:grid-cols-3">
         {about.cards.map((card) => (
-          <article key={card.title} className="grid content-start gap-4 rounded-card border border-border bg-background p-6 hover:border-blue-200 hover:shadow-hover">
+          <article key={card.title} className="card-hover grid content-start gap-4 rounded-card border border-border bg-background p-6">
             <h3 className="text-h4 font-medium">{card.title}</h3>
             <ul className="grid gap-2 text-body text-muted-foreground">
               {card.items.map((item) => (

@@ -22,7 +22,7 @@ export default function Footer() {
             <ul className="flex flex-col">
               {[...clinic.nav, clinic.privacy].map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href} className="inline-flex min-h-tap items-center text-body text-slate-on-dark hover:text-white">
+                  <Link href={item.href} className="inline-flex min-h-tap items-center text-body text-slate-on-dark transition-colors duration-200 ease-standard hover:text-white">
                     {item.label}
                   </Link>
                 </li>
@@ -32,14 +32,14 @@ export default function Footer() {
 
           <ul className="flex flex-col gap-2 text-body text-slate-on-dark">
             <li>
-              <a href={clinic.phone.callHref} className="inline-flex min-h-tap items-center gap-3 hover:text-white">
+              <a href={clinic.phone.callHref} className="inline-flex min-h-tap items-center gap-3 transition-colors duration-200 ease-standard hover:text-white">
                 <Phone aria-hidden="true" className="size-5 shrink-0" />
                 <span className="sr-only">{clinic.labels.phone}: </span>
                 {clinic.phone.display}
               </a>
             </li>
             <li>
-              <a href={`mailto:${clinic.email}`} className="inline-flex min-h-tap items-center gap-3 break-all hover:text-white">
+              <a href={`mailto:${clinic.email}`} className="inline-flex min-h-tap items-center gap-3 break-all transition-colors duration-200 ease-standard hover:text-white">
                 <Mail aria-hidden="true" className="size-5 shrink-0" />
                 <span className="sr-only">{clinic.labels.email}: </span>
                 {clinic.email}

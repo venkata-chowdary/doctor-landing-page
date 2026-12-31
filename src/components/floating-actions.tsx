@@ -1,5 +1,6 @@
 import { CalendarCheck, MessageCircle, Phone } from "lucide-react";
 
+import BookArrow from "@/components/book-arrow";
 import { clinic } from "@/data/clinic";
 
 export default function FloatingActions() {
@@ -10,7 +11,7 @@ export default function FloatingActions() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`${clinic.labels.whatsapp} (${clinic.labels.opensInNewTab})`}
-        className="fixed right-4 bottom-24 z-30 inline-flex size-14 items-center justify-center rounded-full bg-success text-white hover:bg-success/90 md:right-6 md:bottom-6"
+        className="fixed right-4 bottom-24 z-30 inline-flex size-14 items-center justify-center rounded-full bg-success text-white transition-[background-color,transform] duration-200 ease-standard hover:bg-success/90 motion-safe:hover:scale-105 md:right-6 md:bottom-6"
       >
         <MessageCircle aria-hidden="true" className="size-7" />
       </a>
@@ -22,7 +23,7 @@ export default function FloatingActions() {
       >
         <a
           href={clinic.phone.callHref}
-          className="inline-flex min-h-tap items-center justify-center gap-2 rounded-full border border-border-strong bg-secondary text-button font-medium text-secondary-foreground hover:bg-accent"
+          className="inline-flex min-h-tap items-center justify-center gap-2 rounded-full border border-border-strong bg-secondary text-button font-medium text-secondary-foreground transition-colors duration-200 ease-standard hover:bg-accent"
         >
           <Phone aria-hidden="true" className="size-5" />
           {clinic.labels.call}
@@ -31,10 +32,11 @@ export default function FloatingActions() {
           href={clinic.bookingHref}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-tap items-center justify-center gap-2 rounded-full bg-primary text-button font-medium text-primary-foreground hover:bg-primary-hover"
+          className="group/button inline-flex min-h-tap items-center justify-center gap-2 rounded-full bg-primary text-button font-medium text-primary-foreground transition-[background-color,transform] duration-200 ease-standard hover:bg-primary-hover motion-safe:active:scale-[0.98]"
         >
           <CalendarCheck aria-hidden="true" className="size-5" />
           {clinic.labels.bookShort}
+          <BookArrow />
           <span className="sr-only">({clinic.labels.opensInNewTab})</span>
         </a>
       </div>

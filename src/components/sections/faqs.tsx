@@ -1,4 +1,4 @@
-import { ChevronDown } from "lucide-react";
+import { Plus } from "lucide-react";
 
 import Section from "@/components/section";
 import SectionHeading from "@/components/section-heading";
@@ -13,7 +13,7 @@ export default function Faqs() {
           <details key={faq.question} className="group border-b border-border last:border-b-0">
             <summary className="flex min-h-tap cursor-pointer list-none items-center justify-between gap-4 py-4 text-h4 font-medium tracking-title [&::-webkit-details-marker]:hidden">
               {faq.question}
-              <ChevronDown aria-hidden="true" size={20} className="shrink-0 text-link group-open:rotate-180" />
+              <Plus aria-hidden="true" size={20} className="shrink-0 text-link transition-transform duration-220 ease-standard group-open:rotate-45" />
             </summary>
             <p className="pb-5 text-body text-muted-foreground">{faq.answer}</p>
           </details>

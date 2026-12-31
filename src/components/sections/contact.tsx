@@ -22,7 +22,7 @@ export default function Contact() {
             <li key={link.label}>
               <a
                 href={link.href}
-                className="grid min-h-tap grid-cols-[auto_minmax(0,1fr)] items-center gap-4 rounded-card border border-border bg-background p-4 no-underline hovered:shadow-hover"
+                className="grid min-h-tap grid-cols-[auto_minmax(0,1fr)] items-center gap-4 rounded-card border border-border bg-background p-4 no-underline card-hover"
               >
                 <span className="grid size-10 place-items-center rounded-sm bg-accent text-accent-foreground">
                   <link.icon aria-hidden="true" size={20} />

@@ -24,7 +24,7 @@ export const buttonIconSizes = {
 };
 
 export const buttonBase =
-  "group/button inline-flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-button border font-medium no-underline transition-[background-color,border-color,color] duration-200 ease-standard pressed:scale-[0.98] focused:outline-2 focused:outline-offset-3 focused:outline-focus aria-disabled:pointer-events-none aria-disabled:cursor-not-allowed aria-disabled:opacity-50 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50";
+  "group/button inline-flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-button border font-medium no-underline transition-[background-color,border-color,color,transform] duration-200 ease-standard motion-safe:pressed:scale-[0.98] focused:outline-2 focused:outline-offset-3 focused:outline-focus aria-disabled:pointer-events-none aria-disabled:cursor-not-allowed aria-disabled:opacity-50 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50";
 
 export function buttonClasses(variant: keyof typeof buttonVariants = "primary", size: keyof typeof buttonSizes = "default", iconOnly = false, className = "") {
   const sizeClasses = iconOnly ? "touch-target size-10 p-0 md:size-11" : buttonSizes[size];

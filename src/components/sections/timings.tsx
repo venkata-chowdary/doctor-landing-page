@@ -1,5 +1,6 @@
 import { CalendarCheck, Clock, MapPin } from "lucide-react";
 
+import BookArrow from "@/components/book-arrow";
 import { buttonClasses } from "@/components/button-styles";
 import Section from "@/components/section";
 import SectionHeading from "@/components/section-heading";
@@ -11,7 +12,7 @@ export default function Timings() {
     <Section id="timings" aria-labelledby="timings-heading" containerClassName="grid gap-12 max-md:gap-8">
       <SectionHeading headingId="timings-heading" title={timingsContent.title} lead={timingsContent.lead} />
       <div className="grid gap-6 lg:grid-cols-2">
-        <div className="grid content-start gap-5 rounded-card border border-border bg-background p-6 hovered:shadow-hover md:p-8">
+        <div className="grid content-start gap-5 card-hover rounded-card border border-border bg-background p-6 md:p-8">
           <div className="flex items-center gap-3">
             <span className="grid size-10 place-items-center rounded-sm bg-accent text-accent-foreground">
               <Clock aria-hidden="true" size={20} />
@@ -30,10 +31,11 @@ export default function Timings() {
           <a href={clinic.bookingHref} target="_blank" rel="noopener noreferrer" className={buttonClasses("primary", "lg", false, "justify-self-start")}>
             <CalendarCheck aria-hidden="true" size={18} />
             {clinic.labels.book}
+            <BookArrow />
             <span className="sr-only">({clinic.labels.opensInNewTab})</span>
           </a>
         </div>
-        <div className="grid content-start gap-4 rounded-card border border-border bg-background p-6 hovered:shadow-hover md:p-8">
+        <div className="grid content-start gap-4 card-hover rounded-card border border-border bg-background p-6 md:p-8">
           <div className="flex items-center gap-3">
             <span className="grid size-10 place-items-center rounded-sm bg-accent text-accent-foreground">
               <MapPin aria-hidden="true" size={20} />
