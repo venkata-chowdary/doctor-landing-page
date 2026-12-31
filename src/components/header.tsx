@@ -5,7 +5,6 @@ import { useEffect, useRef, useState } from "react";
 import { CalendarCheck, Menu, Phone, X } from "lucide-react";
 import Link from "next/link";
 
-import BookArrow from "@/components/book-arrow";
 import { clinic } from "@/data/clinic";
 
 export default function Header() {
@@ -36,7 +35,7 @@ export default function Header() {
           <span className="text-caption text-muted-foreground">{clinic.shortTitle}</span>
         </Link>
 
-        <nav aria-label={clinic.labels.primaryNav} className="hidden lg:block">
+        <nav aria-label={clinic.labels.primaryNav} className="ml-auto hidden lg:block">
           <ul className="flex items-center gap-1">
             {clinic.nav.map((item) => (
               <li key={item.href}>
@@ -51,15 +50,14 @@ export default function Header() {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 lg:ml-5">
           <a
             href={clinic.bookingHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="group/button hidden min-h-tap items-center gap-2 rounded-full bg-primary px-5 text-button font-medium text-primary-foreground transition-[background-color,transform] duration-200 ease-standard hover:bg-primary-hover motion-safe:active:scale-[0.98] md:inline-flex"
+            className="hidden min-h-tap items-center gap-2 rounded-full bg-primary px-6 text-button font-semibold text-primary-foreground transition-[background-color,transform] duration-200 ease-standard hover:bg-primary-hover motion-safe:active:scale-[0.98] md:inline-flex"
           >
             {clinic.labels.book}
-            <BookArrow />
             <span className="sr-only">({clinic.labels.opensInNewTab})</span>
           </a>
           <a
@@ -104,11 +102,10 @@ export default function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMenuOpen(false)}
-              className="group/button mt-3 inline-flex min-h-tap w-full items-center justify-center gap-2 rounded-full bg-primary px-5 text-button font-medium text-primary-foreground transition-[background-color,transform] duration-200 ease-standard hover:bg-primary-hover motion-safe:active:scale-[0.98]"
+              className="mt-3 inline-flex min-h-tap w-full items-center justify-center gap-2 rounded-full bg-primary px-5 text-button font-medium text-primary-foreground transition-[background-color,transform] duration-200 ease-standard hover:bg-primary-hover motion-safe:active:scale-[0.98]"
             >
               <CalendarCheck aria-hidden="true" className="size-5" />
               {clinic.labels.book}
-              <BookArrow />
               <span className="sr-only">({clinic.labels.opensInNewTab})</span>
             </a>
           </nav>

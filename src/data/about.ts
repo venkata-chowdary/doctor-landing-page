@@ -3,14 +3,15 @@ import { Award, GraduationCap, Languages, Users } from "lucide-react";
 export const about = {
   headingId: "about-heading",
   title: "About Dr. Phani Vardhan Ch",
-  doctorPhotoPending: "Doctor photo to be added",
   clinicPhotoPending: "Clinic photo to be added",
-  badge: "15+ years",
+  viewLabel: "View",
+  moreLabel: "more",
+  lessLabel: "Show less",
   bio: [
     "Dr. Phani Vardhan Ch is a consultant endocrinologist and diabetologist in Hyderabad. He sees adults and children with diabetes, thyroid problems and other hormonal conditions.",
     "He has 15+ years of experience and consults in English, Hindi, Telugu, Kannada and Tamil.",
   ],
-  checklist: [
+  credentials: [
     {
       title: "Qualifications",
       icon: GraduationCap,

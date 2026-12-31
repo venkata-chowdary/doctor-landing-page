@@ -1,7 +1,8 @@
 export const timingsContent = {
   title: "Clinic timings",
   lead: "Visit the clinic in person, or ask about an online consultation when you book.",
-  hoursHeading: "Hours",
+  hoursCaption: "Clinic hours",
+  onlineNote: "Online by appointment",
   locationHeading: "Location",
   mapPlaceholder: "[PLACEHOLDER: map of clinic location]",
   mapLabel: "Map placeholder",

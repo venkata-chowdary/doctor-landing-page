@@ -1,8 +1,11 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 export default function RevealObserver() {
+  const pathname = usePathname();
+
   useEffect(() => {
     const root = document.documentElement;
     root.setAttribute("data-reveal-ready", "");
@@ -62,7 +65,7 @@ export default function RevealObserver() {
     });
 
     const silenceTimer = window.setTimeout(() => {
-      if (!observerResponded) root.classList.remove("reveal-on");
+      if (!observerResponded && document.querySelector("[data-reveal]")) root.classList.remove("reveal-on");
     }, 3000);
 
     return () => {
@@ -70,7 +73,7 @@ export default function RevealObserver() {
       document.removeEventListener("click", showOnAnchorClick);
       revealObserver.disconnect();
     };
-  }, []);
+  }, [pathname]);
 
   return null;
 }

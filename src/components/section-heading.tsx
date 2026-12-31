@@ -3,7 +3,6 @@ import { ReactNode } from "react";
 type SectionHeadingProps = {
   title: ReactNode;
   lead?: ReactNode;
-  align?: "left" | "center";
   tone?: "light" | "on-dark";
   as?: "h1" | "h2" | "h3";
   headingId?: string;
@@ -11,9 +10,9 @@ type SectionHeadingProps = {
   children?: ReactNode;
 };
 
-export default function SectionHeading({ title, lead, align = "left", tone = "light", as: Heading = "h2", headingId, className = "", children }: SectionHeadingProps) {
+export default function SectionHeading({ title, lead, tone = "light", as: Heading = "h2", headingId, className = "", children }: SectionHeadingProps) {
   const onDark = tone === "on-dark";
-  const wrapperClasses = ["grid max-w-[640px] gap-3.5", align === "center" ? "mx-auto justify-items-center text-center" : "justify-items-start", className].filter(Boolean).join(" ");
+  const wrapperClasses = ["grid max-w-measure justify-items-start gap-3", className].filter(Boolean).join(" ");
 
   return (
     <div data-reveal="" className={wrapperClasses}>

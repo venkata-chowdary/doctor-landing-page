@@ -74,17 +74,17 @@ export default function ContactForm() {
     window.open(`${clinic.phone.whatsappHref}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
   }
 
-  const inputClasses = "min-h-tap w-full rounded-input border border-input bg-background px-4 py-2.5 text-body text-foreground aria-invalid:border-error";
+  const inputClasses = "w-full rounded-input border border-input bg-background px-4 text-body text-foreground aria-invalid:border-error";
   const errorClasses = "text-body-sm text-error";
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="grid gap-5 rounded-card border border-border bg-background p-6 md:p-8">
-      <div className="grid gap-1.5">
+    <form onSubmit={handleSubmit} noValidate className="grid gap-4 rounded-card border border-border bg-background p-5 md:p-8">
+      <div className="grid gap-2">
         <h3 className="text-h4 font-medium tracking-title">{form.heading}</h3>
         <p className="text-body-sm text-muted-foreground">{form.note}</p>
       </div>
 
-      <div className="grid gap-1.5">
+      <div className="grid gap-2">
         <label htmlFor="contact-name" className="text-body-sm font-medium">
           {form.nameLabel}
         </label>
@@ -100,7 +100,7 @@ export default function ContactForm() {
           onBlur={handleBlur}
           aria-invalid={errors.name ? "true" : undefined}
           aria-describedby={errors.name ? "contact-name-error" : undefined}
-          className={inputClasses}
+          className={`h-12 ${inputClasses}`}
         />
         {errors.name && (
           <p id="contact-name-error" className={errorClasses}>
@@ -109,7 +109,7 @@ export default function ContactForm() {
         )}
       </div>
 
-      <div className="grid gap-1.5">
+      <div className="grid gap-2">
         <label htmlFor="contact-mobile" className="text-body-sm font-medium">
           {form.mobileLabel}
         </label>
@@ -126,9 +126,9 @@ export default function ContactForm() {
           onBlur={handleBlur}
           aria-invalid={errors.mobile ? "true" : undefined}
           aria-describedby={errors.mobile ? "contact-mobile-hint contact-mobile-error" : "contact-mobile-hint"}
-          className={inputClasses}
+          className={`h-12 ${inputClasses}`}
         />
-        <p id="contact-mobile-hint" className="text-caption text-muted-foreground">
+        <p id="contact-mobile-hint" className="text-body-sm text-muted-foreground">
           {form.mobileHint}
         </p>
         {errors.mobile && (
@@ -138,7 +138,7 @@ export default function ContactForm() {
         )}
       </div>
 
-      <div className="grid gap-1.5">
+      <div className="grid gap-2">
         <label htmlFor="contact-message" className="text-body-sm font-medium">
           {form.messageLabel}
         </label>
@@ -153,7 +153,7 @@ export default function ContactForm() {
           onBlur={handleBlur}
           aria-invalid={errors.message ? "true" : undefined}
           aria-describedby={errors.message ? "contact-message-error" : undefined}
-          className={inputClasses}
+          className={`h-28 py-3 ${inputClasses}`}
         />
         {errors.message && (
           <p id="contact-message-error" className={errorClasses}>
@@ -162,8 +162,8 @@ export default function ContactForm() {
         )}
       </div>
 
-      <button type="submit" className={buttonClasses("primary", "lg", false, "justify-self-start")}>
-        <MessageCircle aria-hidden="true" size={18} />
+      <button type="submit" className={buttonClasses("primary", "lg", false, "md:justify-self-start")}>
+        <MessageCircle aria-hidden="true" className="size-5" />
         {form.submit}
       </button>
     </form>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresh hero design</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', system-ui, sans-serif; background: #e3e7ef; color: #0b1b45; padding: 32px; line-height: 1.6; }
+h2.label { font-size: 16px; font-weight: 600; margin-bottom: 12px; }
+.frame { container-type: inline-size; max-width: 1200px; margin: 0 auto 48px; overflow: hidden; border-radius: 24px; background: #fff; }
+.phone { max-width: 360px; }
+.hero { padding: 16px; }
+.stage { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; padding: 48px; border-radius: 24px; background: #eff3ff; }
+.copy { display: grid; gap: 24px; justify-items: start; }
+.tag { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: #fff; font-size: 13px; font-weight: 500; }
+.tag i { width: 8px; height: 8px; border-radius: 999px; background: #1f6bff; }
+h1 { font-size: 64px; font-weight: 500; line-height: 1.04; letter-spacing: -.025em; }
+h1 span { white-space: nowrap; }
+.lead { max-width: 44ch; font-size: 18px; }
+.muted { color: #5b6478; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.button { display: inline-flex; align-items: center; justify-content: center; height: 48px; padding: 0 24px; border: 1px solid #1f6bff; border-radius: 999px; font-size: 15px; font-weight: 500; white-space: nowrap; color: #1f6bff; background: #fff; }
+.primary { background: #1f6bff; color: #fff; }
+.proof { display: flex; flex-wrap: wrap; gap: 8px 32px; padding-top: 24px; border-top: 1px solid #c2d4ff; width: 100%; font-size: 14px; }
+.proof b { display: block; font-weight: 600; }
+.portrait { display: grid; justify-self: center; width: 100%; max-width: 400px; }
+.portrait img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 24px; }
+.hours { justify-self: center; width: calc(100% - 32px); margin-top: -32px; position: relative; display: grid; gap: 4px; padding: 16px 24px; border: 1px solid #e3e7ef; border-radius: 16px; background: #fff; font-size: 14px; }
+.hours p { display: flex; justify-content: space-between; gap: 16px; }
+.needs { padding: 32px 32px 16px; display: grid; gap: 16px; }
+.needs header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.needs h3 { font-size: 22px; font-weight: 500; letter-spacing: -.01em; }
+.needs a { color: #1757d6; font-size: 14px; font-weight: 500; }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.tile { display: grid; gap: 12px; align-content: start; padding: 24px; border: 1px solid #e3e7ef; border-radius: 16px; }
+.tile svg { width: 40px; height: 40px; padding: 8px; border-radius: 12px; background: #eff3ff; fill: none; stroke: #1757d6; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.tile b { font-weight: 600; line-height: 1.3; }
+.tile span { font-size: 14px; color: #5b6478; }
+
+@container (max-width: 800px) {
+  .hero { padding: 8px; }
+  .stage { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 32px 16px; }
+  h1 { font-size: 40px; }
+  .buttons { flex-direction: column; width: 100%; }
+  .hours { width: calc(100% - 16px); padding: 12px; font-size: 13px; }
+  .hours p { gap: 8px; white-space: nowrap; }
+  .needs { padding: 32px 8px 8px; }
+  .needs header { display: grid; gap: 4px; }
+  .tiles { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .tile { padding: 16px; font-size: 14px; }
+  .tile span { display: none; }
+}
+</style>
+</head>
+<body>
+
+<h2 class="label">Desktop</h2>
+<div class="frame" id="desktop">
+<div class="hero">
+  <div class="stage">
+    <div class="copy">
+      <p class="tag"><i></i>Adult &amp; Paediatric Endocrinology</p>
+      <h1>Dr. Phani <span>Vardhan Ch</span></h1>
+      <p class="lead">Consultant Endocrinologist &amp; Diabetologist, caring for adults and children with diabetes, thyroid and hormone conditions.</p>
+      <div class="buttons"><span class="button primary">Book appointment</span><span class="button">Call +91 98853 99922</span></div>
+      <div class="proof">
+        <p><b>Registration</b><span class="muted">TSMC FMR 90554/2022</span></p>
+        <p><b>Languages</b><span class="muted">English, Hindi, Telugu, Kannada, Tamil</span></p>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="doctor.jpg" alt="Dr. Phani Vardhan Ch">
+      <div class="hours">
+        <p><b>Monday to Saturday</b><span>10 am to 2 pm</span></p>
+        <p><span class="muted">Sunday closed</span><span>6 pm to 9 pm</span></p>
+        <p><span class="muted">Online consultation</span><span>By appointment</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="needs">
+    <header><h3>What brings you in?</h3><a>See all conditions</a></header>
+    <div class="tiles">
+      <div class="tile"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg><b>Diabetes</b><span>Type 1, type 2 and gestational</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><path d="M12 21C5 15 3 12 3 8.500C3 6 5 4 7.500 4c2 0 3.500 1 4.500 3 1-2 2.500-3 4.500-3C19 4 21 6 21 8.500c0 3.500-2 6.500-9 12.500z"/></svg><b>Thyroid disorders</b><span>Underactive, overactive and nodules</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M12 15v7M9 19h6"/></svg><b>PCOS and women's hormones</b><span>Irregular periods and PCOS</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.500 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg><b>Children's growth and puberty</b><span>Short stature, early or delayed puberty</span></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2 class="label" style="max-width:360px;margin-inline:auto">Phone</h2>
+<div class="frame phone" id="phone"></div>
+
+<script>
+document.getElementById('phone').innerHTML = document.getElementById('desktop').innerHTML;
+</script>
+</body>
+</html>

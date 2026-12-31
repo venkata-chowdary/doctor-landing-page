@@ -16,7 +16,10 @@ export const clinic = {
   address: "Clinic address to be confirmed, Hyderabad, Telangana",
   timings: {
     days: "Monday to Saturday",
-    hours: ["10:00 am to 2:00 pm", "6:00 pm to 9:00 pm"],
+    sessions: [
+      { label: "Morning", time: "10 am – 2 pm" },
+      { label: "Evening", time: "6 – 9 pm" },
+    ],
     closed: "Sunday closed",
   },
   onlineConsultation: "By appointment",
@@ -31,8 +34,6 @@ export const clinic = {
   privacy: { label: "Privacy", href: "/privacy" },
   labels: {
     book: "Book appointment",
-    bookShort: "Book",
-    call: "Call",
     callDoctor: "Call the clinic",
     whatsapp: "Chat on WhatsApp",
     openMenu: "Open menu",
@@ -40,7 +41,6 @@ export const clinic = {
     opensInNewTab: "opens in a new tab",
     primaryNav: "Primary",
     footerNav: "Footer",
-    mobileActions: "Quick contact",
     homeLink: "Dr. Phani Vardhan Ch, home",
     registrationPrefix: "Registration",
     phone: "Phone",

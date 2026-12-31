@@ -11,7 +11,7 @@ export const buttonVariants = {
 
 export const buttonSizes = {
   default: "touch-target h-10 px-5 text-button md:h-12 md:px-6",
-  lg: "touch-target h-11 px-5 text-button font-semibold md:h-13 md:px-6 md:text-body",
+  lg: "touch-target h-12 px-6 text-button font-semibold md:h-13 md:text-body",
   sm: "touch-target h-9 px-4 text-body-sm md:h-10 md:px-4.5",
   compact: "touch-target h-10 px-3 text-button md:h-11",
 };
