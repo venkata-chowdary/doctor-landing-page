@@ -12,6 +12,11 @@ const dmSans = DM_Sans({ variable: "--font-dm-sans", subsets: ["latin"], weight:
 export const metadata = {
   title: "Dr. Phani Vardhan Ch | Endocrinologist in Hyderabad",
   description: "Dr. Phani Vardhan Ch, endocrinologist in Hyderabad.",
+  openGraph: { type: "website", locale: "en_IN", siteName: "Dr. Phani Vardhan Ch" },
+};
+
+export const viewport = {
+  themeColor: "#ffffff",
 };
 
 const revealGate = `if ("IntersectionObserver" in window) {

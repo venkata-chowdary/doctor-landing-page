@@ -31,7 +31,7 @@ export default function Timings() {
             ))}
           </dl>
           <p className="text-body-sm text-muted-foreground">
-            {clinic.timings.closed} · {timingsContent.onlineNote}
+            {clinic.timings.closed}. {timingsContent.onlineNote}.
           </p>
           <BookButton className="mt-auto w-full" />
         </div>
