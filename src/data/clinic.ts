@@ -17,8 +17,8 @@ export const clinic = {
   timings: {
     days: "Monday to Saturday",
     sessions: [
-      { label: "Morning", time: "10 am – 2 pm" },
-      { label: "Evening", time: "6 – 9 pm" },
+      { label: "Morning", time: "10 am to 2 pm" },
+      { label: "Evening", time: "6 to 9 pm" },
     ],
     closed: "Sunday closed",
   },
