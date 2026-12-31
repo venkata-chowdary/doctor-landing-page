@@ -1,4 +1,5 @@
 import About from "@/components/sections/about";
+import ClosingPanel from "@/components/sections/closing-panel";
 import Contact from "@/components/sections/contact";
 import Faqs from "@/components/sections/faqs";
 import Gallery from "@/components/sections/gallery";
@@ -15,6 +16,7 @@ export default function Home() {
       <Gallery />
       <Faqs />
       <Timings />
+      <ClosingPanel />
       <Contact />
     </main>
   );

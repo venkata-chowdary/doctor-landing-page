@@ -7,7 +7,7 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-navy-950 pt-section-mobile pb-44 text-white md:pt-band md:pb-24">
+    <footer className="bg-navy-950 pt-section-mobile pb-28 text-white md:pt-band md:pb-24">
       <div className="page-container">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.4fr]">
           <div>

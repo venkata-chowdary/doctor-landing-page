@@ -11,7 +11,7 @@ export default function FloatingActions() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`${clinic.labels.whatsapp} (${clinic.labels.opensInNewTab})`}
-        className="fixed right-4 bottom-24 z-30 inline-flex size-14 items-center justify-center rounded-full bg-success text-white transition-[background-color,transform] duration-200 ease-standard hover:bg-success/90 motion-safe:hover:scale-105 md:right-6 md:bottom-6"
+        className="fixed right-6 bottom-6 z-30 hidden size-14 items-center justify-center rounded-full bg-success text-white transition-[background-color,transform] duration-200 ease-standard hover:bg-success/90 motion-safe:hover:scale-105 md:inline-flex"
       >
         <MessageCircle aria-hidden="true" className="size-7" />
       </a>
@@ -19,7 +19,7 @@ export default function FloatingActions() {
       <div
         role="group"
         aria-label={clinic.labels.mobileActions}
-        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-2 gap-3 border-t border-border bg-white p-3 md:hidden"
+        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-[1fr_auto_1fr] gap-3 border-t border-border bg-white p-3 md:hidden"
       >
         <a
           href={clinic.phone.callHref}
@@ -27,6 +27,15 @@ export default function FloatingActions() {
         >
           <Phone aria-hidden="true" className="size-5" />
           {clinic.labels.call}
+        </a>
+        <a
+          href={clinic.phone.whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`${clinic.labels.whatsapp} (${clinic.labels.opensInNewTab})`}
+          className="inline-flex size-11 items-center justify-center rounded-full bg-success text-white transition-colors duration-200 ease-standard hover:bg-success/90"
+        >
+          <MessageCircle aria-hidden="true" className="size-6" />
         </a>
         <a
           href={clinic.bookingHref}
