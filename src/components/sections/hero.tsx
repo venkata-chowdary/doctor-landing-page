@@ -10,7 +10,7 @@ export default function Hero() {
     <section aria-labelledby={hero.headingId} className="bg-linear-to-b from-white to-blue-50 py-12 text-foreground md:py-16">
       <div className="page-container grid gap-8 md:gap-12">
         <div className="grid items-center gap-8 md:grid-cols-[1fr_1.2fr] md:gap-12">
-          <div className="grid justify-items-start gap-6">
+          <div data-hero="text" className="grid justify-items-start gap-6">
             <p className="rounded-full bg-blue-50 px-4 py-2 text-caption font-medium text-accent-foreground">{clinic.speciality}</p>
             <h1 id={hero.headingId} className="text-display">
               {clinic.name.replace(" Ch", "\u00a0Ch")}
@@ -34,7 +34,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="grid justify-items-center rounded-panel bg-blue-100 p-8 md:order-first">
+          <div data-hero="portrait" className="grid justify-items-center rounded-panel bg-blue-100 p-8 md:order-first">
             <Image
               src={hero.portrait.src}
               alt={hero.portrait.alt}
@@ -48,7 +48,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <dl className="grid grid-cols-2 gap-6 text-center md:grid-cols-4">
+        <dl data-hero="text" className="grid grid-cols-2 gap-6 text-center md:grid-cols-4">
           {hero.facts.map((fact) => (
             <div key={fact.title} className="grid content-start border-l border-blue-200 px-4">
               <dt className="text-body-sm font-semibold">{fact.title}</dt>

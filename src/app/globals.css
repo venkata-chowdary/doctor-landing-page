@@ -206,6 +206,41 @@
   }
 }
 
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.reveal-on [data-hero] {
+    animation: hero-in 800ms var(--ease-standard) backwards;
+  }
+
+  html.reveal-on [data-hero="portrait"] {
+    animation-delay: 200ms;
+  }
+
+  html.reveal-on [data-reveal] {
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+      opacity 560ms var(--ease-standard),
+      transform 560ms var(--ease-standard);
+    transition-delay: calc(var(--reveal-index, 0) * 70ms);
+  }
+
+  html.reveal-on [data-reveal][data-revealed] {
+    opacity: 1;
+    transform: none;
+  }
+
+  html.reveal-on [data-reveal][data-reveal-instant] {
+    transition: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   ::before,

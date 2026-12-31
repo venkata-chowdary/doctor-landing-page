@@ -26,9 +26,9 @@ export default function About() {
               <p key={paragraph}>{paragraph}</p>
             ))}
           </div>
-          <ul className="border-t border-border">
+          <ul data-reveal-group="" className="border-t border-border">
             {about.checklist.map((entry) => (
-              <li key={entry.title} className="grid grid-cols-[2.75rem_minmax(0,1fr)] gap-4 border-b border-border py-4">
+              <li key={entry.title} data-reveal="" className="grid grid-cols-[2.75rem_minmax(0,1fr)] gap-4 border-b border-border py-4">
                 <span className="grid size-11 place-items-center rounded-md bg-accent text-accent-foreground">
                   <entry.icon size={22} aria-hidden="true" />
                 </span>

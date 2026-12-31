@@ -9,7 +9,7 @@ import { closing } from "@/data/closing";
 export default function ClosingPanel() {
   return (
     <Section band aria-labelledby={closing.headingId}>
-      <div className="flex flex-col gap-8 rounded-panel bg-navy-950 p-8 text-white md:flex-row md:items-center md:justify-between md:p-12">
+      <div data-reveal="" className="flex flex-col gap-8 rounded-panel bg-navy-950 p-8 text-white md:flex-row md:items-center md:justify-between md:p-12">
         <div className="grid gap-2">
           <h2 id={closing.headingId} className="text-h2 font-medium tracking-heading">{closing.title}</h2>
           <p className="text-body-lg text-slate-on-dark">{closing.line}</p>

@@ -12,9 +12,9 @@ export default function Services() {
     <Section id="services" surface aria-labelledby={services.headingId}>
       <SectionHeading align="center" title={services.title} lead={services.lead} headingId={services.headingId} />
 
-      <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <ul data-reveal-group="" className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {services.items.map((service, index) => (
-          <li key={service.title}>
+          <li key={service.title} data-reveal="">
             <article className={`card-hover group/card grid h-full content-start gap-3 rounded-card border p-6 ${index === 0 ? "border-navy-950 bg-navy-950 text-white" : "border-border bg-background"}`}>
               <span className={`grid size-11 place-items-center rounded-md transition-colors duration-220 ease-standard group-hover/card:bg-primary group-hover/card:text-primary-foreground ${index === 0 ? "bg-white/10 text-blue-200" : "bg-accent text-accent-foreground"}`}>
                 <service.icon size={22} aria-hidden="true" />

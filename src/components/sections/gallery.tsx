@@ -10,9 +10,9 @@ export default function Gallery() {
     <Section id="gallery" aria-labelledby={gallery.headingId}>
       <SectionHeading align="center" title={gallery.title} lead={gallery.lead} headingId={gallery.headingId} />
 
-      <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <ul data-reveal-group="" className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {gallery.photos.map((photo, index) => (
-          <li key={photo.name} className={index === 0 ? "sm:col-span-2" : ""}>
+          <li key={photo.name} data-reveal="" className={index === 0 ? "sm:col-span-2" : ""}>
             <figure className="group/photo grid h-full grid-rows-[1fr_auto] gap-3">
               <div className={`relative grid place-content-center justify-items-center gap-2 overflow-hidden rounded-card border border-border bg-surface text-muted-foreground ${index === 0 ? "aspect-[4/3] sm:aspect-[2/1] lg:aspect-auto lg:min-h-0" : "aspect-[4/3]"}`}>
                 {photo.src ? (
