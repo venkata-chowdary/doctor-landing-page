@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hero options</title><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap');
+* { box-sizing: border-box; margin: 0; }
+body { font-family: 'DM Sans', system-ui, sans-serif; background: #eef1f6; color: #0b1b45; padding: 32px; line-height: 1.6; }
+section { display: grid; gap: 8px; margin-bottom: 64px; }
+section > h2 { font-weight: 600; }
+.frames { display: grid; grid-template-columns: 1fr 375px; gap: 24px; align-items: start; }
+.desktop, .phone { container-type: inline-size; border-radius: 16px; overflow: hidden; background: #fff; }
+.hero { padding: 64px 48px; display: grid; gap: 48px; }
+.a, .c { color: #fff; background: radial-gradient(60% 70% at 15% 10%, rgb(58 91 168 / .55), transparent 60%), radial-gradient(50% 60% at 90% 30%, rgb(31 107 255 / .35), transparent 65%), linear-gradient(#13265a, #0b1b45); }
+.b { background: linear-gradient(#fff, #eff3ff); }
+.columns { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
+.b .columns { grid-template-columns: 1fr 1.2fr; }
+.copy { display: grid; gap: 24px; justify-items: start; }
+.pill { font-size: 13px; font-weight: 500; padding: 8px 16px; border-radius: 999px; background: rgb(255 255 255 / .1); color: #c2d4ff; }
+.b .pill { background: #eff3ff; color: #1757d6; }
+h1 { font-weight: 500; font-size: 56px; line-height: 1.05; letter-spacing: -.025em; }
+.lead { color: #c9d3ee; font-size: 18px; }
+.b .lead { color: #5b6478; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.button { height: 48px; padding: 0 24px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 500; border: 1px solid transparent; }
+.primary { background: #1f6bff; color: #fff; }
+.secondary { border-color: rgb(255 255 255 / .4); }
+.b .secondary { border-color: #1f6bff; color: #1f6bff; }
+img { display: block; width: 100%; max-width: 400px; aspect-ratio: 1; object-fit: cover; border-radius: 24px; justify-self: center; }
+.panel { display: grid; place-items: center; padding: 32px; border-radius: 24px; background: #dfe8ff; }
+.c { justify-items: center; text-align: center; gap: 32px; }
+.c img { width: 192px; border-radius: 999px; border: 6px solid rgb(255 255 255 / .2); }
+.c .copy { justify-items: center; }
+.c .buttons { justify-content: center; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; width: 100%; }
+.facts div { display: grid; align-content: start; border-left: 1px solid #24376b; padding: 0 16px; }
+.b .facts div { border-color: #c2d4ff; }
+.facts span { font-size: 14px; color: #c9d3ee; }
+.b .facts span { color: #5b6478; }
+@container (max-width: 700px) {
+  .hero { padding: 48px 20px; gap: 32px; }
+  .columns, .b .columns { grid-template-columns: 1fr; gap: 32px; }
+  .b .copy { order: -1; }
+  h1 { font-size: 38px; }
+  .buttons { width: 100%; flex-direction: column; }
+  .facts { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 1100px) { .frames { grid-template-columns: 1fr; } .phone { max-width: 375px; } }
+h1 span { white-space: nowrap; }</style><body><section><h2>A. Navy split</h2><p>Text left, portrait right. Closest to the locked navy hero.</p><div class="frames"><div class="desktop"><div class="hero a"><div class="columns"><div class="copy"><p class="pill">Adult &amp; Paediatric Endocrinology</p><h1>Dr. Phani <span>Vardhan Ch</span></h1><p class="lead">Consultant Endocrinologist &amp; Diabetologist.<br>Registration TSMC FMR 90554/2022.</p><div class="buttons"><span class="button primary">Book appointment</span><span class="button secondary">Call +91 98853 99922</span></div></div><img src="doctor.jpg" alt="Dr. Phani Vardhan Ch"></div><div class="facts"><div><b>Monday to Saturday</b><span>Clinic consultations</span></div><div><b>Online consultation</b><span>By appointment</span></div><div><b>Adults and children</b><span>Diabetes, thyroid and hormones</span></div><div><b>Five languages</b><span>English, Hindi, Telugu, Kannada, Tamil</span></div></div></div></div><div class="phone"><div class="hero a"><div class="columns"><div class="copy"><p class="pill">Adult &amp; Paediatric Endocrinology</p><h1>Dr. Phani <span>Vardhan Ch</span></h1><p class="lead">Consultant Endocrinologist &amp; Diabetologist.<br>Registration TSMC FMR 90554/2022.</p><div class="buttons"><span class="button primary">Book appointment</span><span class="button secondary">Call +91 98853 99922</span></div></div><img src="doctor.jpg" alt="Dr. Phani Vardhan Ch"></div><div class="facts"><div><b>Monday to Saturday</b><span>Clinic consultations</span></div><div><b>Online consultation</b><span>By appointment</span></div><div><b>Adults and children</b><span>Diabetes, thyroid and hormones</span></div><div><b>Five languages</b><span>English, Hindi, Telugu, Kannada, Tamil</span></div></div></div></div></div></section><section><h2>B. Light split</h2><p>White and pale blue, portrait on a blue panel. Feels calmer and more clinical.</p><div class="frames"><div class="desktop"><div class="hero b"><div class="columns"><div class="panel"><img src="doctor.jpg" alt="Dr. Phani Vardhan Ch"></div><div class="copy"><p class="pill">Adult &amp; Paediatric Endocrinology</p><h1>Dr. Phani <span>Vardhan Ch</span></h1><p class="lead">Consultant Endocrinologist &amp; Diabetologist.<br>Registration TSMC FMR 90554/2022.</p><div class="buttons"><span class="button primary">Book appointment</span><span class="button secondary">Call +91 98853 99922</span></div></div></div><div class="facts"><div><b>Monday to Saturday</b><span>Clinic consultations</span></div><div><b>Online consultation</b><span>By appointment</span></div><div><b>Adults and children</b><span>Diabetes, thyroid and hormones</span></div><div><b>Five languages</b><span>English, Hindi, Telugu, Kannada, Tamil</span></div></div></div></div><div class="phone"><div class="hero b"><div class="columns"><div class="panel"><img src="doctor.jpg" alt="Dr. Phani Vardhan Ch"></div><div class="copy"><p class="pill">Adult &amp; Paediatric Endocrinology</p><h1>Dr. Phani <span>Vardhan Ch</span></h1><p class="lead">Consultant Endocrinologist &amp; Diabetologist.<br>Registration TSMC FMR 90554/2022.</p><div class="buttons"><span class="button primary">Book appointment</span><span class="button secondary">Call +91 98853 99922</span></div></div></div><div class="facts"><div><b>Monday to Saturday</b><span>Clinic consultations</span></div><div><b>Online consultation</b><span>By appointment</span></div><div><b>Adults and children</b><span>Diabetes, thyroid and hormones</span></div><div><b>Five languages</b><span>English, Hindi, Telugu, Kannada, Tamil</span></div></div></div></div></div></section><section><h2>C. Navy centred</h2><p>Small round portrait above the name. The least promotional of the three.</p><div class="frames"><div class="desktop"><div class="hero c"><img src="doctor.jpg" alt="Dr. Phani Vardhan Ch"><div class="copy"><p class="pill">Adult &amp; Paediatric Endocrinology</p><h1>Dr. Phani <span>Vardhan Ch</span></h1><p class="lead">Consultant Endocrinologist &amp; Diabetologist.<br>Registration TSMC FMR 90554/2022.</p><div class="buttons"><span class="button primary">Book appointment</span><span class="button secondary">Call +91 98853 99922</span></div></div><div class="facts"><div><b>Monday to Saturday</b><span>Clinic consultations</span></div><div><b>Online consultation</b><span>By appointment</span></div><div><b>Adults and children</b><span>Diabetes, thyroid and hormones</span></div><div><b>Five languages</b><span>English, Hindi, Telugu, Kannada, Tamil</span></div></div></div></div><div class="phone"><div class="hero c"><img src="doctor.jpg" alt="Dr. Phani Vardhan Ch"><div class="copy"><p class="pill">Adult &amp; Paediatric Endocrinology</p><h1>Dr. Phani <span>Vardhan Ch</span></h1><p class="lead">Consultant Endocrinologist &amp; Diabetologist.<br>Registration TSMC FMR 90554/2022.</p><div class="buttons"><span class="button primary">Book appointment</span><span class="button secondary">Call +91 98853 99922</span></div></div><div class="facts"><div><b>Monday to Saturday</b><span>Clinic consultations</span></div><div><b>Online consultation</b><span>By appointment</span></div><div><b>Adults and children</b><span>Diabetes, thyroid and hormones</span></div><div><b>Five languages</b><span>English, Hindi, Telugu, Kannada, Tamil</span></div></div></div></div></div></section></body></html>
