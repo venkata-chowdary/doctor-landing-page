@@ -37,12 +37,12 @@ export default function Hero() {
             <Image
               src={hero.portrait.src}
               alt={hero.portrait.alt}
-              width={392}
-              height={391}
+              width={895}
+              height={1120}
               sizes="(min-width: 768px) 392px, 100vw"
               loading="eager"
               fetchPriority="high"
-              className="aspect-square w-full rounded-panel object-cover md:aspect-[49/59]"
+              className="aspect-square w-full rounded-panel object-cover object-[center_25%] md:aspect-[49/59]"
             />
           </OffsetMedia>
         </div>

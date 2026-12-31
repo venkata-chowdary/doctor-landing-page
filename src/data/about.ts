@@ -3,7 +3,7 @@ import { Award, GraduationCap, Languages, Users } from "lucide-react";
 export const about = {
   headingId: "about-heading",
   title: "About Dr. Phani Vardhan Ch",
-  clinicPhotoPending: "Clinic photo to be added",
+  clinicPhoto: { src: "/images/clinic.jpg", alt: "Consultation desk beside a window" },
   viewLabel: "View",
   moreLabel: "more",
   lessLabel: "Show less",

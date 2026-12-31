@@ -106,4 +106,4 @@ No testimonials or ratings. No "best", "leading", "expert" or "gold medalist". N
 1. `header.tsx`: `h-18` and `4.5rem` can use `header`.
 2. Unused tokens: `shadow-deck`, `shadow-float`, `bg-hero-navy`, `spacing-band`, `container-measure-wide`.
 3. The footer links to `/privacy`, which does not exist yet.
-4. Photos, map and clinic address are placeholders.
+4. Gallery and About photos are generated stand-ins until real clinic photos arrive. Map and clinic address are placeholders.

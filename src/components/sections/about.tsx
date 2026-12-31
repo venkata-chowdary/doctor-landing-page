@@ -1,4 +1,5 @@
 import { Plus } from "lucide-react";
+import Image from "next/image";
 
 import OffsetMedia from "@/components/offset-media";
 import Section from "@/components/section";
@@ -18,8 +19,8 @@ export default function About() {
           ))}
         </div>
         <OffsetMedia>
-          <div className="grid h-60 place-content-center rounded-panel border border-border bg-muted text-body-sm text-muted-foreground md:h-80">
-            {about.clinicPhotoPending}
+          <div className="relative h-60 overflow-hidden rounded-panel bg-muted md:h-80">
+            <Image src={about.clinicPhoto.src} alt={about.clinicPhoto.alt} fill sizes="(min-width: 768px) 392px, 100vw" className="object-cover" />
           </div>
         </OffsetMedia>
       </div>
