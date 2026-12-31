@@ -1,7 +1,7 @@
 export const buttonVariants = {
   primary: "border-transparent bg-primary text-primary-foreground hovered:bg-primary-hover",
   secondary: "border-border bg-secondary text-secondary-foreground hovered:bg-accent",
-  outline: "border-primary bg-transparent text-primary hovered:bg-accent",
+  outline: "border-primary bg-transparent text-link hovered:bg-accent",
   quiet: "border-border-strong bg-background text-foreground hovered:bg-accent",
   white: "border-transparent bg-background text-foreground hovered:bg-accent",
   "ghost-light": "border-white/45 bg-transparent text-white hovered:border-white hovered:bg-white/10",

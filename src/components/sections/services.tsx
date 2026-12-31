@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 import BookArrow from "@/components/book-arrow";
 import Section from "@/components/section";
 import SectionHeading from "@/components/section-heading";
@@ -27,10 +25,11 @@ export default function Services() {
       </ul>
 
       <div className="mt-10 flex justify-center">
-        <Link href={clinic.bookingHref} className={buttonClasses("primary", "lg")}>
+        <a href={clinic.bookingHref} target="_blank" rel="noopener noreferrer" className={buttonClasses("primary", "lg")}>
           {clinic.labels.book}
           <BookArrow />
-        </Link>
+          <span className="sr-only">({clinic.labels.opensInNewTab})</span>
+        </a>
       </div>
     </Section>
   );

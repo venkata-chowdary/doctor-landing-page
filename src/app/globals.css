@@ -114,6 +114,12 @@
   --spacing-band: 4rem;
   --spacing-band-mobile: 3rem;
   --spacing-tap: 2.75rem;
+  --spacing-control: 3rem;
+  --spacing-header: 4.5rem;
+  --spacing-offset: 1.5rem;
+  --spacing-offset-mobile: 1rem;
+  --container-measure: 40rem;
+  --container-measure-wide: 55rem;
   --container-content: 75rem;
 }
 
