@@ -2,12 +2,14 @@ import { ArrowLeft, Plus } from "lucide-react";
 import Link from "next/link";
 
 import BookButton from "@/components/book-button";
+import ConditionDetails from "@/components/condition-details";
 import { clinic } from "@/data/clinic";
 import { services } from "@/data/services";
 
 export const metadata = {
-  title: `${services.title} | ${clinic.name}`,
-  description: services.lead,
+  title: `${services.metaTitle} | ${clinic.name}`,
+  description: services.metaDescription,
+  alternates: { canonical: services.pageHref },
 };
 
 export default function Conditions() {
@@ -19,8 +21,8 @@ export default function Conditions() {
             <ArrowLeft aria-hidden="true" className="size-5" />
             {services.backLabel}
           </Link>
-          <h1 className="text-h1">{services.title}</h1>
-          <p className="text-body-lg text-muted-foreground">{services.lead}</p>
+          <h1 className="text-h1">{services.pageTitle}</h1>
+          <p className="text-body-lg text-muted-foreground">{services.pageLead}</p>
         </div>
 
         <div className="grid gap-2 md:hidden">
@@ -33,7 +35,9 @@ export default function Conditions() {
                 <h2 className="flex-1 text-body leading-snug font-medium">{condition.title}</h2>
                 <Plus aria-hidden="true" className="size-5 shrink-0 text-link transition-transform duration-220 ease-standard group-open:rotate-45" />
               </summary>
-              <p className="px-4 pb-4 text-body-sm text-muted-foreground">{condition.text}</p>
+              <div className="px-4 pb-4">
+                <ConditionDetails condition={condition} />
+              </div>
             </details>
           ))}
         </div>
@@ -45,10 +49,12 @@ export default function Conditions() {
                 <condition.icon aria-hidden="true" className="size-5" />
               </span>
               <h2 className="text-h4 font-medium tracking-title">{condition.title}</h2>
-              <p className="text-body text-muted-foreground">{condition.text}</p>
+              <ConditionDetails condition={condition} />
             </li>
           ))}
         </ul>
+
+        <p className="max-w-measure text-body-sm text-muted-foreground">{services.pageNote}</p>
 
         <BookButton className="md:justify-self-start" />
       </div>

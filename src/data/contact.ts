@@ -1,5 +1,5 @@
 export const timingsContent = {
-  title: "Clinic timings",
+  title: "Clinic timings and location",
   lead: "Visit the clinic in person, or ask about an online consultation when you book.",
   hoursCaption: "Clinic hours",
   onlineNote: "Online by appointment",
@@ -9,8 +9,8 @@ export const timingsContent = {
 };
 
 export const contactContent = {
-  title: "Contact the clinic",
-  lead: "Call, message or send a note below. The clinic will reply to confirm your appointment.",
+  title: "Book a visit or ask a question",
+  lead: "Call, send a WhatsApp message or use the form. The clinic will reply to confirm your appointment.",
   emergency: "In an emergency, go to the nearest hospital.",
   emailLabel: "Email",
   form: {

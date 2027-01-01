@@ -7,6 +7,10 @@ import Services from "@/components/sections/services";
 import Timings from "@/components/sections/timings";
 import Visit from "@/components/sections/visit";
 
+export const metadata = {
+  alternates: { canonical: "/" },
+};
+
 export default function Home() {
   return (
     <main>

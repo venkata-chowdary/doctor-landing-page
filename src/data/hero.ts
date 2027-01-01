@@ -2,7 +2,8 @@ import { clinic } from "./clinic";
 
 export const hero = {
   headingId: "hero-heading",
-  care: "Care for adults and children with diabetes, thyroid and other hormone conditions.",
+  role: `${clinic.shortTitle} in Hyderabad`,
+  care: "Diabetes, thyroid, PCOS and hormone care for adults and children.",
   portrait: { src: "/images/doctor.jpg", alt: `Portrait of ${clinic.name}` },
   callPrefix: "Call",
 };

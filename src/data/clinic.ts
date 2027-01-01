@@ -2,7 +2,6 @@ export const clinic = {
   name: "Dr. Phani Vardhan Ch",
   title: "Consultant Endocrinologist & Diabetologist",
   shortTitle: "Endocrinologist & Diabetologist",
-  speciality: "Adult & Paediatric Endocrinology",
   registration: "TSMC FMR 90554/2022",
   experience: "15+ years",
   languages: ["English", "Hindi", "Telugu", "Kannada", "Tamil"],

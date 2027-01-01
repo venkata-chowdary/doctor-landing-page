@@ -1,7 +1,7 @@
 export const gallery = {
   headingId: "gallery-heading",
   title: "Inside the clinic",
-  lead: "A look at the clinic spaces.",
+  lead: "Reception, waiting area and consultation rooms.",
   photoPending: "Photo to be added",
   photos: [
     { name: "Reception", alt: "Clinic reception", src: "/images/reception.jpg" },

@@ -4,14 +4,16 @@ import Footer from "@/components/footer";
 import FloatingActions from "@/components/floating-actions";
 import Header from "@/components/header";
 import RevealObserver from "@/components/reveal-observer";
+import { siteUrl } from "@/data/site";
 
 import "./globals.css";
 
 const dmSans = DM_Sans({ variable: "--font-dm-sans", subsets: ["latin"], weight: ["400", "500", "600"], display: "swap" });
 
 export const metadata = {
-  title: "Dr. Phani Vardhan Ch | Endocrinologist in Hyderabad",
-  description: "Dr. Phani Vardhan Ch, endocrinologist in Hyderabad.",
+  metadataBase: new URL(siteUrl),
+  title: "Dr. Phani Vardhan Ch | Endocrinologist & Diabetologist, Hyderabad",
+  description: "Endocrinologist and diabetologist in Hyderabad for adults and children. Care for diabetes, thyroid, PCOS and other hormone conditions. Book an appointment.",
   openGraph: { type: "website", locale: "en_IN", siteName: "Dr. Phani Vardhan Ch" },
 };
 

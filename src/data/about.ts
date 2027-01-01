@@ -7,10 +7,7 @@ export const about = {
   viewLabel: "View",
   moreLabel: "more",
   lessLabel: "Show less",
-  bio: [
-    "Dr. Phani Vardhan Ch is a consultant endocrinologist and diabetologist in Hyderabad. He sees adults and children with diabetes, thyroid problems and other hormonal conditions.",
-    "He has 15+ years of experience and consults in English, Hindi, Telugu, Kannada and Tamil.",
-  ],
+  bio: ["Dr. Phani Vardhan treats diabetes, thyroid and other hormone problems in adults and children, with 15+ years of experience."],
   credentials: [
     {
       title: "Qualifications",

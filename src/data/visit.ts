@@ -1,11 +1,11 @@
 export const visit = {
   headingId: "visit-heading",
-  title: "Your visit, step by step",
-  lead: "From booking to follow-up.",
+  title: "What happens at your visit",
+  lead: "Four steps from booking to follow-up.",
   steps: [
-    { title: "Book", text: "Online, by call or WhatsApp." },
-    { title: "Bring reports", text: "Prescriptions, tests and medicines." },
-    { title: "Consult", text: "In the clinic or online." },
-    { title: "Follow up", text: "As the doctor advises." },
+    { title: "Book", text: "Online, by phone or WhatsApp." },
+    { title: "Bring reports", text: "Old results, prescriptions and medicines." },
+    { title: "Consult", text: "Go through symptoms and results." },
+    { title: "Follow up", text: "Review tests and adjust treatment." },
   ],
 };
