@@ -1,7 +1,7 @@
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 import BookButton from "@/components/book-button";
-import { buttonClasses } from "@/components/button-styles";
 import Section from "@/components/section";
 import SectionHeading from "@/components/section-heading";
 import { services } from "@/data/services";
@@ -11,8 +11,9 @@ export default function Services() {
     <Section id="services" surface aria-labelledby={services.headingId} containerClassName="grid gap-6 lg:gap-12">
       <div className="flex flex-col items-start gap-3 md:flex-row md:items-end md:justify-between md:gap-6">
         <SectionHeading title={services.title} lead={services.lead} headingId={services.headingId} />
-        <Link href={services.pageHref} className={buttonClasses("outline", "lg", false, "shrink-0")}>
+        <Link href={services.pageHref} className="group/arrow touch-target inline-flex min-h-6 shrink-0 items-center gap-2 text-body-sm font-medium text-link no-underline">
           {services.viewAll}
+          <ArrowRight aria-hidden="true" className="size-4 transition-transform duration-200 ease-standard group-hover/arrow:translate-x-1" />
         </Link>
       </div>
 
