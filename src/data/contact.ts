@@ -4,8 +4,8 @@ export const timingsContent = {
   hoursCaption: "Clinic hours",
   onlineNote: "Online by appointment",
   locationHeading: "Location",
-  mapPlaceholder: "[PLACEHOLDER: map of clinic location]",
-  mapLabel: "Map placeholder",
+  mapSrc: "https://www.google.com/maps?q=Hyderabad,Telangana&output=embed",
+  mapTitle: "Map of Hyderabad",
 };
 
 export const contactContent = {

@@ -1,13 +1,7 @@
 import { Award, GraduationCap, Languages, Users } from "lucide-react";
 
 export const about = {
-  headingId: "about-heading",
-  title: "About Dr. Phani Vardhan Ch",
-  clinicPhoto: { src: "/images/clinic.jpg", alt: "Consultation desk beside a window" },
-  viewLabel: "View",
-  moreLabel: "more",
-  lessLabel: "Show less",
-  bio: ["Dr. Phani Vardhan treats diabetes, thyroid and other hormone problems in adults and children, with 15+ years of experience."],
+  listLabel: "About Dr. Phani Vardhan Ch",
   credentials: [
     {
       title: "Qualifications",

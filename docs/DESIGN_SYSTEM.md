@@ -71,18 +71,18 @@ Headings are weight 500 with `tracking-heading`. Titles at `text-h4` use `tracki
 
 - Buttons: `buttonClasses(variant, size)` from `src/components/button-styles.ts`. `lg` is 48px on phones and 52px from 768px. Header buttons are 44px.
 - `BookButton`: the primary booking button. No arrow.
-- `OffsetMedia`: a picture over the blue block, offset 24px (16px on phones). Hero and About.
+- `OffsetMedia`: a picture over the blue block, offset 24px (16px on phones). Hero.
 - Sections: `Section` and `SectionHeading` (left aligned).
 - Cards: `rounded-card`, 1px border, 24px padding (16px for compact rows on phones).
 - Icon box: `size-11 rounded-md bg-accent`, icon `size-5`.
 - Icons: lucide-react, always `size-5`.
-- Disclosure: native `details`, used for FAQs, extra memberships and the phone conditions list.
+- Disclosure: native `details`, used for FAQs and the phone conditions list.
 
 ## Pages
 
 | Route | Sections in order |
 |---|---|
-| `/` | Hero, About, Conditions (6 cards; 4 names on phones), Gallery, Visit steps, FAQs, Timings, Contact |
+| `/` | Hero (with the credential cards), Conditions (6 cards; 4 names on phones), Gallery, Visit steps, FAQs, Timings, Contact |
 | `/conditions` | All nine conditions: cards from 768px, rows that open on phones |
 
 The footer has no booking banner above it and phones have no bottom bar. The floating WhatsApp button shows from 768px.
@@ -106,4 +106,4 @@ No testimonials or ratings. No "best", "leading", "expert" or "gold medalist". N
 1. `header.tsx`: `h-18` and `4.5rem` can use `header`.
 2. Unused tokens: `shadow-deck`, `shadow-float`, `bg-hero-navy`, `spacing-band`, `container-measure-wide`.
 3. The footer links to `/privacy`, which does not exist yet.
-4. Gallery and About photos are generated stand-ins until real clinic photos arrive. Map and clinic address are placeholders.
+4. Gallery photos are generated stand-ins until real clinic photos arrive. The map shows Hyderabad only, with no clinic pin; the clinic address is a placeholder.

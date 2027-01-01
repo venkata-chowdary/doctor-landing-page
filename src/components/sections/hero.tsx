@@ -4,6 +4,7 @@ import Image from "next/image";
 import BookButton from "@/components/book-button";
 import { buttonClasses } from "@/components/button-styles";
 import OffsetMedia from "@/components/offset-media";
+import { about } from "@/data/about";
 import { clinic } from "@/data/clinic";
 import { hero } from "@/data/hero";
 
@@ -16,7 +17,7 @@ export default function Hero() {
             {clinic.name.replace(" Ch", "\u00a0Ch")}
           </h1>
           <p className="text-body-lg font-medium">{hero.role}</p>
-          <p className="text-body-lg text-muted-foreground">{hero.care}</p>
+          <p className="max-w-measure text-body-lg text-muted-foreground">{hero.bio}</p>
           <div className="flex w-full flex-col gap-3 pt-3 sm:flex-row sm:flex-wrap md:pt-0">
             <BookButton />
             <a href={clinic.phone.callHref} className={buttonClasses("outline", "lg")}>
@@ -41,6 +42,22 @@ export default function Hero() {
           </OffsetMedia>
         </div>
       </div>
+
+      <ul id="about" aria-label={about.listLabel} data-reveal-group="" className="page-container mt-8 grid gap-4 md:mt-16 md:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+        {about.credentials.map((credential) => (
+          <li key={credential.title} data-reveal="" className="grid content-start gap-3 rounded-card border border-border p-4 lg:p-6">
+            <span className="grid size-11 place-items-center rounded-md bg-accent text-accent-foreground">
+              <credential.icon aria-hidden="true" className="size-5" />
+            </span>
+            <h2 className="text-h4 font-medium tracking-title">{credential.title}</h2>
+            <div className="grid gap-1 text-body-sm text-muted-foreground">
+              {credential.items.map((item) => (
+                <p key={item}>{item}</p>
+              ))}
+            </div>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

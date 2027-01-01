@@ -43,13 +43,13 @@ export default function Timings() {
             </span>
             <h3 className="text-h4 font-medium tracking-title">{timingsContent.locationHeading}</h3>
           </div>
-          <div
-            role="img"
-            aria-label={timingsContent.mapLabel}
-            className="grid h-40 place-items-center rounded-md border border-border bg-muted p-4 text-center text-body-sm text-muted-foreground"
-          >
-            {timingsContent.mapPlaceholder}
-          </div>
+          <iframe
+            src={timingsContent.mapSrc}
+            title={timingsContent.mapTitle}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            className="min-h-60 w-full flex-1 rounded-md border border-border bg-muted"
+          />
           <p className="text-body text-muted-foreground">{clinic.address}</p>
         </div>
       </div>

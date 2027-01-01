@@ -9,7 +9,12 @@ import { services } from "@/data/services";
 export default function Services() {
   return (
     <Section id="services" surface aria-labelledby={services.headingId} containerClassName="grid gap-6 lg:gap-12">
-      <SectionHeading title={services.title} lead={services.lead} headingId={services.headingId} />
+      <div className="flex flex-col items-start gap-3 md:flex-row md:items-end md:justify-between md:gap-6">
+        <SectionHeading title={services.title} lead={services.lead} headingId={services.headingId} />
+        <Link href={services.pageHref} className={buttonClasses("outline", "lg", false, "shrink-0")}>
+          {services.viewAll}
+        </Link>
+      </div>
 
       <ul data-reveal-group="" className="grid gap-2 md:grid-cols-2 md:gap-6 lg:grid-cols-3">
         {services.items.slice(0, 6).map((condition, index) => (
@@ -25,12 +30,7 @@ export default function Services() {
         ))}
       </ul>
 
-      <div className="flex flex-col-reverse gap-3 sm:flex-row">
-        <BookButton />
-        <Link href={services.pageHref} className={buttonClasses("outline", "lg")}>
-          {services.viewAll}
-        </Link>
-      </div>
+      <BookButton className="sm:justify-self-center" />
     </Section>
   );
 }

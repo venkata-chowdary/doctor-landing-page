@@ -1,4 +1,3 @@
-import About from "@/components/sections/about";
 import Contact from "@/components/sections/contact";
 import Faqs from "@/components/sections/faqs";
 import Gallery from "@/components/sections/gallery";
@@ -15,7 +14,6 @@ export default function Home() {
   return (
     <main>
       <Hero />
-      <About />
       <Services />
       <Gallery />
       <Visit />
