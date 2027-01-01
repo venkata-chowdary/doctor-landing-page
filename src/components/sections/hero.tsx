@@ -1,4 +1,4 @@
-import { Phone } from "lucide-react";
+import { PhoneCall } from "lucide-react";
 import Image from "next/image";
 
 import BookButton from "@/components/book-button";
@@ -20,9 +20,9 @@ export default function Hero() {
           <p className="max-w-measure text-body-lg text-muted-foreground">{hero.bio}</p>
           <div className="flex w-full flex-col gap-3 pt-3 sm:flex-row sm:flex-wrap md:pt-0">
             <BookButton />
-            <a href={clinic.phone.callHref} className={buttonClasses("outline", "lg")}>
-              <Phone aria-hidden="true" className="size-5" />
-              {hero.callPrefix} {clinic.phone.display}
+            <a href={clinic.phone.callHref} aria-label={`${hero.callPrefix} ${clinic.phone.display}`} className={buttonClasses("quiet", "lg")}>
+              <PhoneCall aria-hidden="true" className="size-4.5" />
+              {clinic.phone.localDisplay}
             </a>
           </div>
         </div>

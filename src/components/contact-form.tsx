@@ -162,8 +162,8 @@ export default function ContactForm() {
         )}
       </div>
 
-      <button type="submit" className={buttonClasses("primary", "lg", false, "md:justify-self-start")}>
-        <MessageCircle aria-hidden="true" className="size-5" />
+      <button type="submit" className={buttonClasses("primary", "default", false, "md:justify-self-start")}>
+        <MessageCircle aria-hidden="true" className="size-4.25" />
         {form.submit}
       </button>
     </form>

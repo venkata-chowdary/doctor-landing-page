@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { CalendarCheck, Menu, Phone, X } from "lucide-react";
 import Link from "next/link";
 
+import { buttonClasses } from "@/components/button-styles";
 import { clinic } from "@/data/clinic";
 
 export default function Header() {
@@ -55,8 +56,9 @@ export default function Header() {
             href={clinic.bookingHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden min-h-tap items-center gap-2 rounded-full bg-primary px-6 text-button font-semibold text-primary-foreground transition-[background-color,transform] duration-200 ease-standard hover:bg-primary-hover motion-safe:active:scale-[0.98] md:inline-flex"
+            className={buttonClasses("primary", "default", false, "max-md:hidden")}
           >
+            <CalendarCheck aria-hidden="true" className="size-4.25" />
             {clinic.labels.book}
             <span className="sr-only">({clinic.labels.opensInNewTab})</span>
           </a>
@@ -102,9 +104,9 @@ export default function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMenuOpen(false)}
-              className="mt-3 inline-flex min-h-tap w-full items-center justify-center gap-2 rounded-full bg-primary px-5 text-button font-medium text-primary-foreground transition-[background-color,transform] duration-200 ease-standard hover:bg-primary-hover motion-safe:active:scale-[0.98]"
+              className={buttonClasses("primary", "default", false, "mt-3 w-full")}
             >
-              <CalendarCheck aria-hidden="true" className="size-5" />
+              <CalendarCheck aria-hidden="true" className="size-4.25" />
               {clinic.labels.book}
               <span className="sr-only">({clinic.labels.opensInNewTab})</span>
             </a>

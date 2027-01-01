@@ -17,8 +17,8 @@ export default function NotFound() {
         <h1 className="text-h1">{notFoundContent.title}</h1>
         <p className="max-w-measure text-body-lg text-muted-foreground">{notFoundContent.lead}</p>
         <div className="flex w-full flex-col justify-center gap-3 pt-3 sm:flex-row">
-          <Link href="/" className={buttonClasses("outline", "lg")}>
-            <ArrowLeft aria-hidden="true" className="size-5" />
+          <Link href="/" className={buttonClasses("quiet", "lg")}>
+            <ArrowLeft aria-hidden="true" className="size-4.5" />
             {notFoundContent.homeLabel}
           </Link>
           <BookButton />

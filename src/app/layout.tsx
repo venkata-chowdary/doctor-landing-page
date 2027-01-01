@@ -8,7 +8,7 @@ import { siteUrl } from "@/data/site";
 
 import "./globals.css";
 
-const dmSans = DM_Sans({ variable: "--font-dm-sans", subsets: ["latin"], weight: ["400", "500", "600"], display: "swap" });
+const dmSans = DM_Sans({ variable: "--font-dm-sans", subsets: ["latin"], axes: ["opsz"], display: "swap" });
 
 export const metadata = {
   metadataBase: new URL(siteUrl),

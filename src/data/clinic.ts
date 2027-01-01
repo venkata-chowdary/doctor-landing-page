@@ -7,6 +7,7 @@ export const clinic = {
   languages: ["English", "Hindi", "Telugu", "Kannada", "Tamil"],
   phone: {
     display: "+91 98853 99922",
+    localDisplay: "98853 99922",
     callHref: "tel:+919885399922",
     whatsappHref: "https://wa.me/919885399922",
   },
